@@ -368,7 +368,7 @@
     });
 
     // Configuração da API
-    let API_KEY = localStorage.getItem('vini_api_key') || '';
+    let API_KEY = localStorage.getItem('vini_api_key') || 'AIzaSyCsa3tR6qYoYGQ54ShweK-8cEg5ChQhhBk';
     const MODEL = 'gemini-2.0-flash';
     const API_URL = `https://generativelanguage.googleapis.com/v1beta/models/${MODEL}:generateContent`;
 
